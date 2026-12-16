@@ -1,0 +1,62 @@
+---
+alwaysApply: true
+---
+
+# 番茄时钟APP后端开发规范
+
+## 技术选型
+
+- **核心框架**: Spring Boot 3.5.3
+- **安全认证**: Spring Security + JWT令牌认证
+- **数据访问**: Spring Data JPA
+- **数据库**: MySQL 8.0
+- **缓存方案**: Redis
+- **API文档**: Swagger/OpenAPI 3.0
+- **构建工具**: Maven
+- **部署方式**: Docker容器化
+
+## 项目结构规范
+
+- 采用分层架构：controller、service、repository、model
+- 统一异常处理机制
+- 遵循RESTful API设计原则
+- 使用DTO模式进行数据传输
+
+## 编码规范
+
+- 遵循阿里巴巴Java开发手册
+- 类、方法必须添加javadoc注释
+- 日志记录使用SLF4J + Logback
+- 代码提交前必须通过单元测试
+
+## 数据库设计规范
+
+- 表名使用小写，单词间用下划线分隔
+- 主键命名为id，使用自增长
+- 创建和修改时间字段必须添加
+- 必要字段添加索引提高查询效率
+
+## 安全规范
+
+- 敏感数据加密存储
+- API接口访问权限控制
+- 防SQL注入、XSS攻击
+- 用户密码采用BCrypt加密
+
+## 性能优化
+
+- 合理使用Redis缓存
+- 大数据量查询使用分页
+- API响应时间控制在200ms以内
+- 定期进行性能压测
+
+## 接口文档与测试
+
+- 必须集成 Swagger（推荐使用 Springfox 或 springdoc-openapi）用于自动生成接口文档。
+- 所有对外提供的 RESTful API 必须通过 Swagger 进行文档说明，包含接口描述、参数、返回值、状态码等。
+- 开发环境下需开启 Swagger UI，便于开发和测试人员在线查看和调试接口。
+- 生产环境下应关闭 Swagger UI，仅保留文档生成能力，防止接口信息泄露。
+- Swagger 文档地址需在 README 或相关文档中注明，便于团队成员访问。
+- 大数据量查询使用分页
+- API响应时间控制在200ms以内
+- 定期进行性能压测

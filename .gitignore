@@ -1,0 +1,17 @@
+# 环境变量（含密钥，勿提交）
+.env
+.screenshots
+
+# 前端依赖与构建产物
+**/node_modules
+**/dist
+
+# Java 构建产物
+**/target
+
+# Python 缓存与虚拟环境
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/.venv
+**/venv

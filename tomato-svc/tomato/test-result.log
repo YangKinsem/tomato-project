@@ -1,0 +1,1118 @@
+﻿.\mvnw.cmd : WARNING: A terminally deprecated method in sun.misc.Unsafe has bee
+n called
+所在位置 行:1 字符: 1
++ .\mvnw.cmd test 2>&1 | Out-File test-result.log -Encoding utf8
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.
+internal.aop.HiddenClassDefiner (file:/C:/Users/79486/.m2/wrapper/dists/apache-
+maven-3.9.10/a38810a491b03367137adfdfbe7d14c4/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.
+inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< com.clock:tomato >--------------------------
+[INFO] Building tomato 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ tomato ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ tomato ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ tomato ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ tomato ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ tomato ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.clock.tomato.DurationControllerTest
+19:56:25.422 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.clock.tomato.DurationControllerTest]: DurationControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:56:25.598 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.DurationControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.3)
+
+2026-06-13T19:56:27.957+08:00  INFO 20144 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-13T19:56:28.116+08:00  INFO 20144 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 130 ms. Found 5 JPA repository interfaces.
+2026-06-13T19:56:29.013+08:00  INFO 20144 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-06-13T19:56:29.031+08:00  INFO 20144 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-13T19:56:29.033+08:00  INFO 20144 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2026-06-13T19:56:29.125+08:00  INFO 20144 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/v1]     : Initializing Spring embedded WebApplicationContext
+2026-06-13T19:56:29.127+08:00  INFO 20144 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2739 ms
+2026-06-13T19:56:29.403+08:00  INFO 20144 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-13T19:56:29.475+08:00  INFO 20144 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2026-06-13T19:56:29.531+08:00  INFO 20144 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-13T19:56:29.893+08:00  INFO 20144 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-13T19:56:29.916+08:00  INFO 20144 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-13T19:56:30.078+08:00  INFO 20144 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:tomato_test user=SA
+2026-06-13T19:56:30.078+08:00  INFO 20144 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-13T19:56:30.099+08:00  WARN 20144 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-13T19:56:30.121+08:00  INFO 20144 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-13T19:56:31.019+08:00  INFO 20144 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-13T19:56:31.066+08:00  INFO 20144 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-13T19:56:31.609+08:00  INFO 20144 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-13T19:56:33.106+08:00  WARN 20144 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-13T19:56:33.420+08:00  WARN 20144 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 7b640797-ebe7-477d-8086-fe7deb9bd883
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-13T19:56:33.905+08:00  INFO 20144 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/v1]     : Initializing Spring TestDispatcherServlet ''
+2026-06-13T19:56:33.905+08:00  INFO 20144 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-13T19:56:33.906+08:00  INFO 20144 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-06-13T19:56:34.093+08:00  INFO 20144 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 60555 (http) with context path '/v1'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will 
+no longer work in future releases of the JDK. Please add Mockito as an agent to
+ your build as described in Mockito's documentation: https://javadoc.io/doc/org
+.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\79486\.m2\repositor
+y\net\bytebuddy\byte-buddy-agent\1.17.6\byte-buddy-agent-1.17.6.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamic
+AgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrume
+nt.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future re
+lease
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader cla
+sses because bootstrap classpath has been appended
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /durations
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NCwiZXhwIjoxNzgxNDM4MTk0fQ.dEvr3081OjMn9-J4b-iOV-FgpG4elUIvvRwmCZPWfng", Content-Length:"32"]
+             Body = {"duration":120,"is_frequent":0}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.DurationController
+           Method = com.clock.tomato.controller.DurationController#createDuration(DurationCreateDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.clock.tomato.exception.CustomException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":400,"message":"常用时长设置无效","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /durations/5
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NCwiZXhwIjoxNzgxNDM4MTk0fQ.dEvr3081OjMn9-J4b-iOV-FgpG4elUIvvRwmCZPWfng", Content-Length:"17"]
+             Body = {"is_frequent":1}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.DurationController
+           Method = com.clock.tomato.controller.DurationController#updateDuration(Long, DurationUpdateDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.clock.tomato.exception.CustomException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":400,"message":"常用时长设置无效","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 9, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 9.983 s <<< FAILURE! -- in com.clock.tomato.DurationControllerTest
+[ERROR] com.clock.tomato.DurationControllerTest.createDuration_shouldSucceed -- Time elapsed: 0.059 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<400>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.DurationControllerTest.createDuration_shouldSucceed(DurationControllerTest.java:60)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.DurationControllerTest.updateDuration_shouldSucceed -- Time elapsed: 0.015 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<400>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.DurationControllerTest.updateDuration_shouldSucceed(DurationControllerTest.java:98)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.clock.tomato.RecordControllerTest
+2026-06-13T19:56:35.209+08:00  INFO 20144 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.RecordControllerTest]: RecordControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T19:56:35.212+08:00  INFO 20144 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.RecordControllerTest
+2026-06-13T19:56:35.294+08:00  WARN 20144 --- [           main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-06-13T19:56:35.412+08:00  WARN 20144 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23502, SQLState: 23502
+2026-06-13T19:56:35.412+08:00 ERROR 20144 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : NULL not allowed for column "ACTUAL_DURATION"; SQL statement:
+insert into focus_records (actual_duration,created_time,duration,end_time,start_time,status,tag_id,task_id,user_id,id) values (?,?,?,?,?,?,?,?,?,default) [23502-232]
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /records
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE", Content-Length:"148"]
+             Body = {"tag_id":5,"task_id":1,"duration":60,"actual_duration":60,"start_time":"2026-06-13T10:00:00","end_time":"2026-06-13T11:00:00","status":"completed"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.RecordController
+           Method = com.clock.tomato.controller.RecordController#createRecord(RecordCreateDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.dao.DataIntegrityViolationException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":500,"message":"服务器内部错误: could not execute statement [NULL not allowed for column \"ACTUAL_DURATION\"; SQL statement:\ninsert into focus_records (actual_duration,created_time,duration,end_time,start_time,status,tag_id,task_id,user_id,id) values (?,?,?,?,?,?,?,?,?,default) [23502-232]] [insert into focus_records (actual_duration,created_time,duration,end_time,start_time,status,tag_id,task_id,user_id,id) values (?,?,?,?,?,?,?,?,?,default)]; SQL [insert into focus_records (actual_duration,created_time,duration,end_time,start_time,status,tag_id,task_id,user_id,id) values (?,?,?,?,?,?,?,?,?,default)]; constraint [null]","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /records/stats
+       Parameters = {type=[daily], startDate=[2026-06-10], endDate=[2026-06-10]}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.RecordController
+           Method = com.clock.tomato.controller.RecordController#getStats(String, String, String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":{"totalDuration":130,"totalCount":4,"completedCount":3,"interruptedCount":1,"tagDistribution":[{"tagId":3,"tagName":"阅读","duration":45,"count":1},{"tagId":5,"tagName":"编程","duration":55,"count":2},{"tagId":6,"tagName":"写作","duration":30,"count":1}],"dailyData":[{"date":"2026-06-10","duration":25,"count":1},{"date":"2026-06-11","duration":60,"count":2},{"date":"2026-06-12","duration":45,"count":1}]}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /records/stats
+       Parameters = {type=[daily]}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIzIiwidXNlcm5hbWUiOiJib2IiLCJpYXQiOjE3ODEzNTE3OTUsImV4cCI6MTc4MTQzODE5NX0.pKry8e_BssfKR3XqoxUalWZ3EdBnf2NnfoeIcClrg04"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.RecordController
+           Method = com.clock.tomato.controller.RecordController#getStats(String, String, String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":{"totalDuration":130,"totalCount":4,"completedCount":3,"interruptedCount":1,"tagDistribution":[{"tagId":3,"tagName":"阅读","duration":45,"count":1},{"tagId":5,"tagName":"编程","duration":55,"count":2},{"tagId":6,"tagName":"写作","duration":30,"count":1}],"dailyData":[{"date":"2026-06-10","duration":25,"count":1},{"date":"2026-06-11","duration":60,"count":2},{"date":"2026-06-12","duration":45,"count":1}]}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 8, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.296 s <<< FAILURE! -- in com.clock.tomato.RecordControllerTest
+[ERROR] com.clock.tomato.RecordControllerTest.createRecord_shouldSucceed -- Time elapsed: 0.047 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<500>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.RecordControllerTest.createRecord_shouldSucceed(RecordControllerTest.java:85)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.RecordControllerTest.getStats_filterByDateRange -- Time elapsed: 0.014 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <1> but was: <4>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at com.clock.tomato.RecordControllerTest.getStats_filterByDateRange(RecordControllerTest.java:124)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.RecordControllerTest.getStats_bobRecordsShouldBeIsolated -- Time elapsed: 0.014 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <0> but was: <4>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at com.clock.tomato.RecordControllerTest.getStats_bobRecordsShouldBeIsolated(RecordControllerTest.java:137)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.clock.tomato.TagControllerTest
+2026-06-13T19:56:35.509+08:00  INFO 20144 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.TagControllerTest]: TagControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T19:56:35.513+08:00  INFO 20144 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.TagControllerTest
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /tags
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE", Content-Length:"29"]
+             Body = {"name":"","color":"#8BC34A"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TagController
+           Method = com.clock.tomato.controller.TagController#createTag(TagCreateDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.bind.MethodArgumentNotValidException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":500,"message":"服务器内部错误: Validation failed for argument [0] in public com.clock.tomato.util.ApiResponse<com.clock.tomato.pojo.vo.TagResponseVO> com.clock.tomato.controller.TagController.createTag(com.clock.tomato.pojo.dto.TagCreateDTO) with 2 errors: [Field error in object 'tagCreateDTO' on field 'name': rejected value []; codes [NotBlank.tagCreateDTO.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [tagCreateDTO.name,name]; arguments []; default message [name]]; default message [标签名称不能为空]] [Field error in object 'tagCreateDTO' on field 'name': rejected value []; codes [Size.tagCreateDTO.name,Size.name,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [tagCreateDTO.name,name]; arguments []; default message [name],50,1]; default message [标签名称长度为1-50个字符]] ","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 11, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.204 s <<< FAILURE! -- in com.clock.tomato.TagControllerTest
+[ERROR] com.clock.tomato.TagControllerTest.createTag_emptyName_shouldFail -- Time elapsed: 0.018 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<400> but was:<500>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TagControllerTest.createTag_emptyName_shouldFail(TagControllerTest.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.clock.tomato.TaskControllerTest
+2026-06-13T19:56:35.714+08:00  INFO 20144 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.TaskControllerTest]: TaskControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T19:56:35.719+08:00  INFO 20144 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.TaskControllerTest
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /tasks
+       Parameters = {}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TaskController
+           Method = com.clock.tomato.controller.TaskController#listTasks(TaskQueryDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":{"content":[{"id":1,"title":"背单词","description":"每天背20个新单词","tagId":5,"tagName":null,"targetDuration":25,"completedDuration":0,"dueDate":"2026-07-01","reminderTime":null,"status":"pending","createdTime":"2026-06-13T19:56:33.837892","updatedTime":"2026-06-13T19:56:33.837892"}],"pageable":{"pageNumber":0,"pageSize":20,"sort":{"empty":false,"sorted":true,"unsorted":false},"offset":0,"unpaged":false,"paged":true},"last":true,"totalPages":1,"totalElements":1,"size":20,"number":0,"sort":{"empty":false,"sorted":true,"unsorted":false},"numberOfElements":1,"first":true,"empty":false}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /tasks
+       Parameters = {status=[completed]}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TaskController
+           Method = com.clock.tomato.controller.TaskController#listTasks(TaskQueryDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":{"content":[],"pageable":{"pageNumber":0,"pageSize":20,"sort":{"empty":false,"sorted":true,"unsorted":false},"offset":0,"unpaged":false,"paged":true},"last":true,"totalPages":0,"totalElements":0,"size":20,"number":0,"sort":{"empty":false,"sorted":true,"unsorted":false},"numberOfElements":0,"first":true,"empty":true}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-06-13T19:56:35.803+08:00  WARN 20144 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23502, SQLState: 23502
+2026-06-13T19:56:35.803+08:00 ERROR 20144 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : NULL not allowed for column "TARGET_DURATION"; SQL statement:
+insert into focus_tasks (completed_duration,created_time,description,due_date,reminder_time,status,tag_id,target_duration,title,updated_time,user_id,id) values (?,?,?,?,?,?,?,?,?,?,?,default) [23502-232]
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /tasks
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE", Content-Length:"96"]
+             Body = {"title":"newtask","description":"test","tag_id":5,"target_duration":50,"due_date":"2026-07-15"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TaskController
+           Method = com.clock.tomato.controller.TaskController#createTask(TaskCreateDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.dao.DataIntegrityViolationException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":500,"message":"服务器内部错误: could not execute statement [NULL not allowed for column \"TARGET_DURATION\"; SQL statement:\ninsert into focus_tasks (completed_duration,created_time,description,due_date,reminder_time,status,tag_id,target_duration,title,updated_time,user_id,id) values (?,?,?,?,?,?,?,?,?,?,?,default) [23502-232]] [insert into focus_tasks (completed_duration,created_time,description,due_date,reminder_time,status,tag_id,target_duration,title,updated_time,user_id,id) values (?,?,?,?,?,?,?,?,?,?,?,default)]; SQL [insert into focus_tasks (completed_duration,created_time,description,due_date,reminder_time,status,tag_id,target_duration,title,updated_time,user_id,id) values (?,?,?,?,?,?,?,?,?,?,?,default)]; constraint [null]","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /tasks/4
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE", Content-Length:"66"]
+             Body = {"title":"newtask_v2","target_duration":60,"status":"in_progress"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TaskController
+           Method = com.clock.tomato.controller.TaskController#updateTask(Long, TaskUpdateDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.clock.tomato.exception.CustomException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":400,"message":"事项不存在或无权限","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /tasks/4
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyIiwidXNlcm5hbWUiOiJhbGljZSIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.vKrSZ-w3zH1YxQ4clu0OM_JrOaGPZ1yY2G9w79wCRQc", Content-Length:"16"]
+             Body = {"title":"hack"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TaskController
+           Method = com.clock.tomato.controller.TaskController#updateTask(Long, TaskUpdateDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":{"id":4,"title":"hack","description":"阅读技术书籍","tagId":3,"tagName":null,"targetDuration":60,"completedDuration":30,"dueDate":"2026-07-01","reminderTime":null,"status":"in_progress","createdTime":"2026-06-13T19:56:33.837892","updatedTime":"2026-06-13T19:56:35.8390586"}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /tasks/4/archive
+       Parameters = {}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TaskController
+           Method = com.clock.tomato.controller.TaskController#archiveTask(Long)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.clock.tomato.exception.CustomException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":400,"message":"事项不存在或无权限","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = DELETE
+      Request URI = /tasks/4
+       Parameters = {}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxIiwidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlhdCI6MTc4MTM1MTc5NSwiZXhwIjoxNzgxNDM4MTk1fQ.FkGcJzsNBk6v-f0qlvqe7QhYOmKE9k6glma3uuJAKuE"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TaskController
+           Method = com.clock.tomato.controller.TaskController#deleteTask(Long)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = com.clock.tomato.exception.CustomException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":400,"message":"事项不存在或无权限","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 8, Failures: 7, Errors: 0, Skipped: 0, Time elapsed: 0.168 s <<< FAILURE! -- in com.clock.tomato.TaskControllerTest
+[ERROR] com.clock.tomato.TaskControllerTest.listTasks_shouldReturnUserTasks -- Time elapsed: 0.044 s <<< FAILURE!
+java.lang.AssertionError: 
+JSON path "$.data.content"
+Expected: a collection with size a value equal to or greater than <3>
+     but: collection size <1> was less than <3>
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:107)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$0(JsonPathResultMatchers.java:88)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TaskControllerTest.listTasks_shouldReturnUserTasks(TaskControllerTest.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.TaskControllerTest.listTasks_filterByStatus -- Time elapsed: 0.019 s <<< FAILURE!
+java.lang.AssertionError: 
+JSON path "$.data.content"
+Expected: a collection with size <1>
+     but: collection size was <0>
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:107)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$0(JsonPathResultMatchers.java:88)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TaskControllerTest.listTasks_filterByStatus(TaskControllerTest.java:52)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.TaskControllerTest.createTask_shouldSucceed -- Time elapsed: 0.018 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<500>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TaskControllerTest.createTask_shouldSucceed(TaskControllerTest.java:65)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.TaskControllerTest.updateTask_shouldSucceed -- Time elapsed: 0.017 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<400>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TaskControllerTest.updateTask_shouldSucceed(TaskControllerTest.java:80)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.TaskControllerTest.updateTask_otherUserTask_shouldFail -- Time elapsed: 0.020 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<400> but was:<200>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TaskControllerTest.updateTask_otherUserTask_shouldFail(TaskControllerTest.java:95)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.TaskControllerTest.archiveTask_shouldSucceed -- Time elapsed: 0.010 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<400>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TaskControllerTest.archiveTask_shouldSucceed(TaskControllerTest.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.TaskControllerTest.deleteTask_shouldSucceed -- Time elapsed: 0.011 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<400>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TaskControllerTest.deleteTask_shouldSucceed(TaskControllerTest.java:112)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.clock.tomato.TomatoApplicationTests
+2026-06-13T19:56:35.883+08:00  INFO 20144 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.TomatoApplicationTests]: TomatoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T19:56:35.884+08:00  INFO 20144 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.TomatoApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.3)
+
+2026-06-13T19:56:36.222+08:00  INFO 20144 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-13T19:56:36.248+08:00  INFO 20144 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 5 JPA repository interfaces.
+2026-06-13T19:56:36.318+08:00  INFO 20144 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-13T19:56:36.320+08:00  INFO 20144 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-13T19:56:36.327+08:00  INFO 20144 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-13T19:56:36.328+08:00  INFO 20144 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-13T19:56:36.330+08:00  INFO 20144 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:tomato_test user=SA
+2026-06-13T19:56:36.330+08:00  INFO 20144 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-13T19:56:36.330+08:00  WARN 20144 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-13T19:56:36.331+08:00  INFO 20144 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-13T19:56:36.396+08:00  INFO 20144 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-13T19:56:36.404+08:00  INFO 20144 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-13T19:56:36.601+08:00  WARN 20144 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-13T19:56:36.669+08:00  WARN 20144 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 7f0f33b7-3b27-442c-b523-ddc8919de446
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.965 s -- in com.clock.tomato.TomatoApplicationTests
+[INFO] Running com.clock.tomato.UserControllerTest
+2026-06-13T19:56:36.851+08:00  INFO 20144 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.UserControllerTest]: UserControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T19:56:36.855+08:00  INFO 20144 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.UserControllerTest
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /users/login
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"44"]
+             Body = {"username":"testuser","password":"test123"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.UserController
+           Method = com.clock.tomato.controller.UserController#login(UserLoginDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":401,"message":"用户名或密码错误","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /users/profile
+       Parameters = {}
+          Headers = []
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = null
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 403
+    Error message = Forbidden
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /users/profile
+       Parameters = {}
+          Headers = [token:"invalid-token"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = null
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 403
+    Error message = Forbidden
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /users/login
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"41"]
+             Body = {"username":"alice","password":"test123"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.UserController
+           Method = com.clock.tomato.controller.UserController#login(UserLoginDTO)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":401,"message":"用户名或密码错误","data":null}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 12, Failures: 4, Errors: 4, Skipped: 0, Time elapsed: 0.481 s <<< FAILURE! -- in com.clock.tomato.UserControllerTest
+[ERROR] com.clock.tomato.UserControllerTest.login_correctCredentials_shouldReturnToken -- Time elapsed: 0.096 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<401>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.UserControllerTest.login_correctCredentials_shouldReturnToken(UserControllerTest.java:68)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.UserControllerTest.getProfile_withToken_shouldSucceed -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalArgumentException: Header value must not be null
+	at org.springframework.util.Assert.notNull(Assert.java:181)
+	at org.springframework.mock.web.MockHttpServletRequest.doAddHeaderValue(MockHttpServletRequest.java:1094)
+	at org.springframework.mock.web.MockHttpServletRequest.addHeader(MockHttpServletRequest.java:1088)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.lambda$buildRequest$2(AbstractMockHttpServletRequestBuilder.java:755)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.springframework.util.MultiValueMapAdapter.forEach(MultiValueMapAdapter.java:179)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.buildRequest(AbstractMockHttpServletRequestBuilder.java:753)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:172)
+	at com.clock.tomato.UserControllerTest.getProfile_withToken_shouldSucceed(UserControllerTest.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.UserControllerTest.getProfile_withoutToken_shouldReturn401 -- Time elapsed: 0.006 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<403>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.UserControllerTest.getProfile_withoutToken_shouldReturn401(UserControllerTest.java:115)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.UserControllerTest.getProfile_withInvalidToken_shouldReturn401 -- Time elapsed: 0.007 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<403>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.UserControllerTest.getProfile_withInvalidToken_shouldReturn401(UserControllerTest.java:124)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.UserControllerTest.updateProfile_shouldSucceed -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.IllegalArgumentException: Header value must not be null
+	at org.springframework.util.Assert.notNull(Assert.java:181)
+	at org.springframework.mock.web.MockHttpServletRequest.doAddHeaderValue(MockHttpServletRequest.java:1094)
+	at org.springframework.mock.web.MockHttpServletRequest.addHeader(MockHttpServletRequest.java:1088)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.lambda$buildRequest$2(AbstractMockHttpServletRequestBuilder.java:755)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.springframework.util.MultiValueMapAdapter.forEach(MultiValueMapAdapter.java:179)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.buildRequest(AbstractMockHttpServletRequestBuilder.java:753)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:172)
+	at com.clock.tomato.UserControllerTest.updateProfile_shouldSucceed(UserControllerTest.java:132)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.UserControllerTest.login_alice_shouldGetHerToken -- Time elapsed: 0.106 s <<< FAILURE!
+java.lang.AssertionError: JSON path "$.code" expected:<200> but was:<401>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:172)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$2(JsonPathResultMatchers.java:112)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.UserControllerTest.login_alice_shouldGetHerToken(UserControllerTest.java:150)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.UserControllerTest.getSettings_shouldReturnDefaultSettings -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalArgumentException: Header value must not be null
+	at org.springframework.util.Assert.notNull(Assert.java:181)
+	at org.springframework.mock.web.MockHttpServletRequest.doAddHeaderValue(MockHttpServletRequest.java:1094)
+	at org.springframework.mock.web.MockHttpServletRequest.addHeader(MockHttpServletRequest.java:1088)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.lambda$buildRequest$2(AbstractMockHttpServletRequestBuilder.java:755)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.springframework.util.MultiValueMapAdapter.forEach(MultiValueMapAdapter.java:179)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.buildRequest(AbstractMockHttpServletRequestBuilder.java:753)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:172)
+	at com.clock.tomato.UserControllerTest.getSettings_shouldReturnDefaultSettings(UserControllerTest.java:161)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.UserControllerTest.updateSettings_shouldSucceed -- Time elapsed: 0.005 s <<< ERROR!
+java.lang.IllegalArgumentException: Header value must not be null
+	at org.springframework.util.Assert.notNull(Assert.java:181)
+	at org.springframework.mock.web.MockHttpServletRequest.doAddHeaderValue(MockHttpServletRequest.java:1094)
+	at org.springframework.mock.web.MockHttpServletRequest.addHeader(MockHttpServletRequest.java:1088)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.lambda$buildRequest$2(AbstractMockHttpServletRequestBuilder.java:755)
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:987)
+	at org.springframework.util.MultiValueMapAdapter.forEach(MultiValueMapAdapter.java:179)
+	at org.springframework.test.web.servlet.request.AbstractMockHttpServletRequestBuilder.buildRequest(AbstractMockHttpServletRequestBuilder.java:753)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:172)
+	at com.clock.tomato.UserControllerTest.updateSettings_shouldSucceed(UserControllerTest.java:173)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   DurationControllerTest.createDuration_shouldSucceed:60 JSON path "$.code" expected:<200> but was:<400>
+[ERROR]   DurationControllerTest.updateDuration_shouldSucceed:98 JSON path "$.code" expected:<200> but was:<400>
+[ERROR]   RecordControllerTest.createRecord_shouldSucceed:85 JSON path "$.code" expected:<200> but was:<500>
+[ERROR]   RecordControllerTest.getStats_bobRecordsShouldBeIsolated:137 expected: <0> but was: <4>
+[ERROR]   RecordControllerTest.getStats_filterByDateRange:124 expected: <1> but was: <4>
+[ERROR]   TagControllerTest.createTag_emptyName_shouldFail:103 JSON path "$.code" expected:<400> but was:<500>
+[ERROR]   TaskControllerTest.archiveTask_shouldSucceed:103 JSON path "$.code" expected:<200> but was:<400>
+[ERROR]   TaskControllerTest.createTask_shouldSucceed:65 JSON path "$.code" expected:<200> but was:<500>
+[ERROR]   TaskControllerTest.deleteTask_shouldSucceed:112 JSON path "$.code" expected:<200> but was:<400>
+[ERROR]   TaskControllerTest.listTasks_filterByStatus:52 JSON path "$.data.content"
+Expected: a collection with size <1>
+     but: collection size was <0>
+[ERROR]   TaskControllerTest.listTasks_shouldReturnUserTasks:43 JSON path "$.data.content"
+Expected: a collection with size a value equal to or greater than <3>
+     but: collection size <1> was less than <3>
+[ERROR]   TaskControllerTest.updateTask_otherUserTask_shouldFail:95 JSON path "$.code" expected:<400> but was:<200>
+[ERROR]   TaskControllerTest.updateTask_shouldSucceed:80 JSON path "$.code" expected:<200> but was:<400>
+[ERROR]   UserControllerTest.getProfile_withInvalidToken_shouldReturn401:124 Status expected:<200> but was:<403>
+[ERROR]   UserControllerTest.getProfile_withoutToken_shouldReturn401:115 Status expected:<200> but was:<403>
+[ERROR]   UserControllerTest.login_alice_shouldGetHerToken:150 JSON path "$.code" expected:<200> but was:<401>
+[ERROR]   UserControllerTest.login_correctCredentials_shouldReturnToken:68 JSON path "$.code" expected:<200> but was:<401>
+[ERROR] Errors: 
+[ERROR]   UserControllerTest.getProfile_withToken_shouldSucceed:103 ? IllegalArgument Header value must not be null
+[ERROR]   UserControllerTest.getSettings_shouldReturnDefaultSettings:161 ? IllegalArgument Header value must not be null
+[ERROR]   UserControllerTest.updateProfile_shouldSucceed:132 ? IllegalArgument Header value must not be null
+[ERROR]   UserControllerTest.updateSettings_shouldSucceed:173 ? IllegalArgument Header value must not be null
+[INFO] 
+[ERROR] Tests run: 49, Failures: 17, Errors: 4, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15.591 s
+[INFO] Finished at: 2026-06-13T19:56:37+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.3:test (default-test) on project tomato: There are test failures.
+[ERROR] 
+[ERROR] See D:\workspace\ai coding\tomato\tomato\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

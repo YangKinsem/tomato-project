@@ -1,0 +1,40 @@
+﻿./mvnw.cmd : WARNING: A terminally deprecated method in sun.misc.Unsafe has bee
+n called
+所在位置 行:1 字符: 1
++ ./mvnw.cmd compile --no-transfer-progress 2>&1 | Out-File -FilePath b ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.
+internal.aop.HiddenClassDefiner (file:/C:/Users/79486/.m2/wrapper/dists/apache-
+maven-3.9.10/a38810a491b03367137adfdfbe7d14c4/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.
+inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< com.clock:tomato >--------------------------
+[INFO] Building tomato 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ tomato ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ tomato ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 53 source files with javac [debug parameters release 21] to target\classes
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/pojo/dto/RecordCreateDTO.java: D:\workspace\ai coding\tomato\tomato\src\main\java\com\clock\tomato\pojo\dto\RecordCreateDTO.java使用或覆盖了已过时的 API。
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/pojo/dto/RecordCreateDTO.java: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/service/impl/UserServiceImpl.java: D:\workspace\ai coding\tomato\tomato\src\main\java\com\clock\tomato\service\impl\UserServiceImpl.java使用了未经检查或不安全的操作。
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/service/impl/UserServiceImpl.java: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.077 s
+[INFO] Finished at: 2026-06-12T12:17:00+08:00
+[INFO] ------------------------------------------------------------------------

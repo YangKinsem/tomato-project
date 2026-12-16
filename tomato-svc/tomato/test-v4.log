@@ -1,0 +1,358 @@
+﻿.\mvnw.cmd : WARNING: A terminally deprecated method in sun.misc.Unsafe has bee
+n called
+所在位置 行:1 字符: 1
++ .\mvnw.cmd clean test 2>&1 | Out-File test-v4.log -Encoding utf8
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A term...has been called 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.
+internal.aop.HiddenClassDefiner (file:/C:/Users/79486/.m2/wrapper/dists/apache-
+maven-3.9.10/a38810a491b03367137adfdfbe7d14c4/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.
+inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< com.clock:tomato >--------------------------
+[INFO] Building tomato 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.4.1:clean (default-clean) @ tomato ---
+[INFO] Deleting D:\workspace\ai coding\tomato\tomato\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ tomato ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ tomato ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 53 source files with javac [debug parameters release 21] to target\classes
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/pojo/dto/RecordCreateDTO.java: D:\workspace\ai coding\tomato\tomato\src\main\java\com\clock\tomato\pojo\dto\RecordCreateDTO.java使用或覆盖了已过时的 API。
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/pojo/dto/RecordCreateDTO.java: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/service/impl/UserServiceImpl.java: D:\workspace\ai coding\tomato\tomato\src\main\java\com\clock\tomato\service\impl\UserServiceImpl.java使用了未经检查或不安全的操作。
+[INFO] /D:/workspace/ai coding/tomato/tomato/src/main/java/com/clock/tomato/service/impl/UserServiceImpl.java: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ tomato ---
+[INFO] Copying 2 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ tomato ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 6 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ tomato ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.clock.tomato.DurationControllerTest
+22:13:24.508 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.clock.tomato.DurationControllerTest]: DurationControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+22:13:24.669 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.DurationControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.3)
+
+2026-06-13T22:13:26.931+08:00  INFO 14244 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-13T22:13:27.110+08:00  INFO 14244 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 156 ms. Found 5 JPA repository interfaces.
+2026-06-13T22:13:28.280+08:00  INFO 14244 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-06-13T22:13:28.317+08:00  INFO 14244 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-13T22:13:28.317+08:00  INFO 14244 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2026-06-13T22:13:28.430+08:00  INFO 14244 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/v1]     : Initializing Spring embedded WebApplicationContext
+2026-06-13T22:13:28.431+08:00  INFO 14244 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3041 ms
+2026-06-13T22:13:28.754+08:00  INFO 14244 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-13T22:13:28.865+08:00  INFO 14244 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.18.Final
+2026-06-13T22:13:28.935+08:00  INFO 14244 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-13T22:13:29.382+08:00  INFO 14244 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-13T22:13:29.428+08:00  INFO 14244 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-13T22:13:29.706+08:00  INFO 14244 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:tomato_test user=SA
+2026-06-13T22:13:29.709+08:00  INFO 14244 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-13T22:13:29.732+08:00  WARN 14244 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-13T22:13:29.761+08:00  INFO 14244 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-13T22:13:30.915+08:00  INFO 14244 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-13T22:13:30.956+08:00  INFO 14244 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-13T22:13:31.517+08:00  INFO 14244 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-13T22:13:33.180+08:00  WARN 14244 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-13T22:13:33.550+08:00  WARN 14244 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: d320e211-2476-4959-b963-acdd29db6164
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-13T22:13:34.355+08:00  INFO 14244 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/v1]     : Initializing Spring TestDispatcherServlet ''
+2026-06-13T22:13:34.355+08:00  INFO 14244 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-13T22:13:34.355+08:00  INFO 14244 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-06-13T22:13:34.688+08:00  INFO 14244 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 51872 (http) with context path '/v1'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will 
+no longer work in future releases of the JDK. Please add Mockito as an agent to
+ your build as described in Mockito's documentation: https://javadoc.io/doc/org
+.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\79486\.m2\repositor
+y\net\bytebuddy\byte-buddy-agent\1.17.6\byte-buddy-agent-1.17.6.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamic
+AgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrume
+nt.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future re
+lease
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader cla
+sses because bootstrap classpath has been appended
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.73 s -- in com.clock.tomato.DurationControllerTest
+[INFO] Running com.clock.tomato.RecordControllerTest
+2026-06-13T22:13:36.071+08:00  INFO 14244 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.RecordControllerTest]: RecordControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T22:13:36.079+08:00  INFO 14244 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.RecordControllerTest
+2026-06-13T22:13:36.353+08:00  WARN 14244 --- [           main] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /records
+       Parameters = {status=[completed]}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIyIiwidXNlcm5hbWUiOiJyZWNfdGVzdGVyIiwiaWF0IjoxNzgxMzYwMDE2LCJleHAiOjE3ODE0NDY0MTZ9.VnRgcaLoFTZkoaq6R7r0iy47YtUHlOEi4M0dyCFOXDQ"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.RecordController
+           Method = com.clock.tomato.controller.RecordController#listRecords(String, String, Integer, Integer, String, Integer, Integer)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":{"content":[{"id":1,"tagId":5,"taskId":1,"duration":30,"actualDuration":30,"startTime":"2026-06-10T10:00:00","endTime":"2026-06-10T10:30:00","status":"completed","createdTime":"2026-06-13T22:13:36.221646"},{"id":2,"tagId":5,"taskId":1,"duration":45,"actualDuration":40,"startTime":"2026-06-11T14:00:00","endTime":"2026-06-11T14:40:00","status":"interrupted","createdTime":"2026-06-13T22:13:36.230328"},{"id":3,"tagId":5,"taskId":1,"duration":25,"actualDuration":25,"startTime":"2026-06-12T09:00:00","endTime":"2026-06-12T09:25:00","status":"completed","createdTime":"2026-06-13T22:13:36.234591"}],"pageable":{"pageNumber":0,"pageSize":20,"sort":{"sorted":false,"empty":true,"unsorted":true},"offset":0,"unpaged":false,"paged":true},"totalPages":1,"totalElements":3,"last":true,"size":20,"number":0,"first":true,"sort":{"sorted":false,"empty":true,"unsorted":true},"numberOfElements":3,"empty":false}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /records/stats
+       Parameters = {type=[daily]}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIzIiwidXNlcm5hbWUiOiJib2JfdGVzdGVyIiwiaWF0IjoxNzgxMzYwMDE2LCJleHAiOjE3ODE0NDY0MTZ9.ECizK4Q9_bCPjVvVm_rkR6m5c7AfFl-gSPx2htrYcrc"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.RecordController
+           Method = com.clock.tomato.controller.RecordController#getStats(String, String, String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":{"totalDuration":95,"totalCount":3,"completedCount":2,"interruptedCount":1,"tagDistribution":[{"tagId":5,"tagName":"rec_tag","duration":95,"count":3}],"dailyData":[{"date":"2026-06-10","duration":30,"count":1},{"date":"2026-06-11","duration":40,"count":1},{"date":"2026-06-12","duration":25,"count":1}]}}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 4, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.383 s <<< FAILURE! -- in com.clock.tomato.RecordControllerTest
+[ERROR] com.clock.tomato.RecordControllerTest.listRecords_filterByStatus -- Time elapsed: 0.020 s <<< FAILURE!
+java.lang.AssertionError: 
+JSON path "$.data.content"
+Expected: a collection with size <2>
+     but: collection size was <3>
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:107)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$0(JsonPathResultMatchers.java:88)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.RecordControllerTest.listRecords_filterByStatus(RecordControllerTest.java:92)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[ERROR] com.clock.tomato.RecordControllerTest.getStats_bobShouldSeeOnlyHisRecords -- Time elapsed: 0.016 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: bob should see 0 records ==> expected: <0> but was: <3>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at com.clock.tomato.RecordControllerTest.getStats_bobShouldSeeOnlyHisRecords(RecordControllerTest.java:118)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.clock.tomato.TagControllerTest
+2026-06-13T22:13:36.456+08:00  INFO 14244 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.TagControllerTest]: TagControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T22:13:36.459+08:00  INFO 14244 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.TagControllerTest
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /tags
+       Parameters = {isDefault=[1]}
+          Headers = [token:"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0IiwidXNlcm5hbWUiOiJ0YWdfdGVzdGVyIiwiaWF0IjoxNzgxMzYwMDE2LCJleHAiOjE3ODE0NDY0MTZ9.nHOLH53vyIe4IvdZ7meOMNDhwWPqdDOjTNsDfMtEipI"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.clock.tomato.controller.TagController
+           Method = com.clock.tomato.controller.TagController#listTags(Integer)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"code":200,"message":"success","data":[{"id":1,"name":"learn","color":"#FF9800","isDefault":1,"createdTime":"2026-06-13T22:13:34.23491"},{"id":2,"name":"work","color":"#2196F3","isDefault":1,"createdTime":"2026-06-13T22:13:34.23491"},{"id":3,"name":"reading","color":"#4CAF50","isDefault":1,"createdTime":"2026-06-13T22:13:34.23491"},{"id":4,"name":"sport","color":"#E91E63","isDefault":1,"createdTime":"2026-06-13T22:13:34.23491"},{"id":6,"name":"pre_custom_tag","color":"#9C27B0","isDefault":0,"createdTime":"2026-06-13T22:13:36.567172"}]}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.278 s <<< FAILURE! -- in com.clock.tomato.TagControllerTest
+[ERROR] com.clock.tomato.TagControllerTest.listTags_filterBySystemDefault -- Time elapsed: 0.009 s <<< FAILURE!
+java.lang.AssertionError: 
+JSON path "$.data"
+Expected: a collection with size <4>
+     but: collection size was <5>
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.springframework.test.util.JsonPathExpectationsHelper.assertValue(JsonPathExpectationsHelper.java:107)
+	at org.springframework.test.web.servlet.result.JsonPathResultMatchers.lambda$value$0(JsonPathResultMatchers.java:88)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.clock.tomato.TagControllerTest.listTags_filterBySystemDefault(TagControllerTest.java:65)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.clock.tomato.TaskControllerTest
+2026-06-13T22:13:36.740+08:00  INFO 14244 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.TaskControllerTest]: TaskControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T22:13:36.745+08:00  INFO 14244 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.TaskControllerTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.248 s -- in com.clock.tomato.TaskControllerTest
+[INFO] Running com.clock.tomato.TomatoApplicationTests
+2026-06-13T22:13:36.991+08:00  INFO 14244 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.TomatoApplicationTests]: TomatoApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T22:13:36.993+08:00  INFO 14244 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.TomatoApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.3)
+
+2026-06-13T22:13:37.340+08:00  INFO 14244 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-13T22:13:37.375+08:00  INFO 14244 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 5 JPA repository interfaces.
+2026-06-13T22:13:37.504+08:00  INFO 14244 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-13T22:13:37.507+08:00  INFO 14244 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-13T22:13:37.523+08:00  INFO 14244 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-13T22:13:37.525+08:00  INFO 14244 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-13T22:13:37.527+08:00  INFO 14244 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:tomato_test user=SA
+2026-06-13T22:13:37.527+08:00  INFO 14244 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-13T22:13:37.529+08:00  WARN 14244 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-13T22:13:37.530+08:00  INFO 14244 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-13T22:13:37.609+08:00  INFO 14244 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-13T22:13:37.625+08:00  INFO 14244 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-13T22:13:37.812+08:00  WARN 14244 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-13T22:44:18.871+08:00  WARN 14244 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: a210f4b0-e22d-4109-bc85-3b51c9b695fd
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1842 s -- in com.clock.tomato.TomatoApplicationTests
+[INFO] Running com.clock.tomato.UserControllerTest
+2026-06-13T22:44:19.097+08:00  INFO 14244 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.clock.tomato.UserControllerTest]: UserControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-13T22:44:19.107+08:00  INFO 14244 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.clock.tomato.TomatoApplication for test class com.clock.tomato.UserControllerTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.915 s -- in com.clock.tomato.UserControllerTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   RecordControllerTest.getStats_bobShouldSeeOnlyHisRecords:118 bob should see 0 records ==> expected: <0> but was: <3>
+[ERROR]   RecordControllerTest.listRecords_filterByStatus:92 JSON path "$.data.content"
+Expected: a collection with size <2>
+     but: collection size was <3>
+[ERROR]   TagControllerTest.listTags_filterBySystemDefault:65 JSON path "$.data"
+Expected: a collection with size <4>
+     but: collection size was <5>
+[INFO] 
+[ERROR] Tests run: 43, Failures: 3, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  31:02 min
+[INFO] Finished at: 2026-06-13T22:44:20+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.3:test (default-test) on project tomato: There are test failures.
+[ERROR] 
+[ERROR] See D:\workspace\ai coding\tomato\tomato\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

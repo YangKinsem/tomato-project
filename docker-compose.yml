@@ -1,0 +1,66 @@
+services:
+  nginx:
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile
+    ports:
+      - "8080:80"
+    depends_on:
+      - java
+      - ai-agent
+    mem_limit: 128m
+    cpus: 0.5
+
+  java:
+    build:
+      context: ./tomato-svc/tomato
+      dockerfile: Dockerfile
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/tomato?useUnicode=true&characterEncoding=utf8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai
+      DB_USERNAME: root
+      DB_PASSWORD: ${MYSQL_ROOT_PASSWORD:-123456}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET 未设置，请先在 .env 中配置至少 32 字节的随机密钥}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    mem_limit: 1536m
+    cpus: 1.0
+
+  ai-agent:
+    build:
+      context: ./ai-agent
+      dockerfile: Dockerfile
+    environment:
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+      JAVA_BASE_URL: http://java:8088/v1
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET 未设置，请先在 .env 中配置至少 32 字节的随机密钥}
+    depends_on:
+      - java
+    volumes:
+      - ai_agent_data:/data
+    mem_limit: 512m
+    cpus: 0.5
+
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-123456}
+      MYSQL_DATABASE: tomato
+    command:
+      - --innodb-buffer-pool-size=128M
+      - --max-connections=50
+      - --performance-schema=OFF
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+    mem_limit: 512m
+    cpus: 1.0
+
+volumes:
+  mysql_data:
+  ai_agent_data:

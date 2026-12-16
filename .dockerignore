@@ -1,0 +1,31 @@
+# VCS
+.git
+.gitignore
+
+# 前端依赖与构建产物
+**/node_modules
+**/dist
+
+# Java 构建产物
+**/target
+
+# Python 缓存与虚拟环境
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/.venv
+**/venv
+
+# 环境变量与密钥（避免泄漏进镜像）
+.env
+.env.*
+
+# IDE / 编辑器
+.vscode
+.idea
+.trae
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
